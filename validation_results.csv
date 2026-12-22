@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"24 records, 6 fields, 0 nulls, unique event_ids, assets LAB-01..LAB-03","24 records, 6 fields, 0 nulls, 24 unique IDs",PASS,working_practice_data.csv & asset_register.csv row/schema check
+T02,Missing or empty input,Flag empty/missing asset without silent replacement,Detected empty asset on synthetic row EVENT-9999 (count=1),PASS,Validation check flagged blank asset field
+T03,Constraint violation,"Reject/flag severity outside {low, medium, high} or unknown asset outside LAB-01..LAB-03","Detected invalid severity ""critical"" and asset ""LAB-09"" on synthetic row EVENT-9998",PASS,Schema/domain constraint check flagged violation

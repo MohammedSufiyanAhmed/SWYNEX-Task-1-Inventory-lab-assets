@@ -1,0 +1,4 @@
+asset_id,owner,record_count,services,event_types,max_severity,sample_events,data_classification
+LAB-01,Unassigned (fictional practice input; not supplied),8,"Consultation, Installation","access_denied, configuration_change, login",high,EVENT-0003..EVENT-0024,Synthetic / Fictional Practice Input
+LAB-02,Unassigned (fictional practice input; not supplied),10,"Consultation, Installation, Repair","access_denied, configuration_change, login",high,EVENT-0001..EVENT-0022,Synthetic / Fictional Practice Input
+LAB-03,Unassigned (fictional practice input; not supplied),6,"Installation, Repair","access_denied, configuration_change, login",high,EVENT-0005..EVENT-0012,Synthetic / Fictional Practice Input
